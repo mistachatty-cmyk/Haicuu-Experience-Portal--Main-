@@ -4,5 +4,14 @@
   "installCommand": "pnpm install --no-frozen-lockfile",
   "buildCommand": "BASE_PATH=/ PORT=3000 NODE_ENV=production pnpm --filter @workspace/haiku-experience run build",
   "outputDirectory": "artifacts/haiku-experience/dist/public",
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ],
+  "git": {
+    "deploymentEnabled": false
+  },
+  "ignoreCommand": "exit 0"
 }
